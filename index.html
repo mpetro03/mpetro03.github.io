@@ -21,10 +21,10 @@
         <div class="bio-text">
           <h1 class="name">Mikhail Petrov</h1>
           <p>
-            I'm a machine learning scientist based in the Boston area. I received my Ph.D. in Mechanical Engineering from <a href="https://www.tufts.edu/">Tufts University</a> in 2025, after training in physics and nanophysics, and I'm currently a Research Associate at Tufts.
+            I'm a machine learning scientist and Research Associate at <a href="https://www.tufts.edu/">Tufts University</a>, based in the Boston area. I received my Ph.D. in Mechanical Engineering from Tufts in 2025; my background is in computational physics and nanophysics.
           </p>
           <p>
-            My work applies deep learning and probabilistic modeling to scientific data, with an emphasis on rigorous evaluation. I've built models for cancer detection and patient-level prediction from atomic force microscopy cell images, and studied how representations from pathology foundation models transfer to new cell types in H&amp;E histology (<a href="https://github.com/mpetro03/cellvit-nucleus-embeddings">CellViT project</a>). In Bayesian deep learning, I co-developed methods for uncertainty-aware transfer learning and hyperparameter learning (AISTATS 2026, TMLR 2024). In industry, I've worked on protein–ligand structure and affinity prediction with co-folding models at Pioneering Intelligence, and on hybrid physics–ML inference of protein structure from 2D IR spectra at Flagship Pioneering. I also maintain <a href="https://github.com/mpetro03/surfdesc">surfdesc</a>, a tested Python library of surface-topography descriptors.
+            I apply deep learning and probabilistic modeling to scientific data, with an emphasis on rigorous evaluation. My work spans Bayesian deep learning and uncertainty-aware transfer learning, cancer detection from atomic force microscopy cell images, and representation learning with pathology foundation models. In industry, I've worked on protein–ligand structure and affinity prediction at Pioneering Intelligence and on hybrid physics–ML inference of protein structure at Flagship Pioneering.
           </p>
           <p class="bio-links">
             <a href="mailto:mikhail.petrov@tufts.edu">Email</a> &nbsp;/&nbsp;
@@ -38,6 +38,32 @@
           <a href="images/MikhailPetrov.jpg"><img src="images/MikhailPetrov.jpg" alt="Mikhail Petrov" width="405" height="405"></a>
         </div>
       </header>
+
+      <section class="section-header">
+        <h2>Projects</h2>
+      </section>
+
+      <section class="papers">
+
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/cellvit_after.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/cellvit_before.jpg" alt="Nucleus embeddings from a frozen CellViT" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/mpetro03/cellvit-nucleus-embeddings" class="papertitle">Nucleus Embeddings from a Frozen CellViT: Encoder Tokens vs. Decoder Features</a>
+          <div class="paper-authors"><strong>Mikhail Petrov</strong></div>
+          <div class="paper-venue"><em>Research project</em>, 2026</div>
+          <div class="paper-links"><a href="https://github.com/mpetro03/cellvit-nucleus-embeddings">code &amp; results</a></div>
+          <p class="paper-desc">Decoder features of a frozen CellViT beat the encoder tokens used by CellViT++ on cell types it was trained on (CoNSeP), but fall to zero-shot level on new immune subtypes (Lizard), where encoder tokens generalize far better. Area-weighted token pooling improves CellViT++ on both.</p>
+        </div>
+      </article>
+
+      </section>
 
       <section class="section-header">
         <h2>Research</h2>
@@ -161,32 +187,6 @@
 
       </section>
 
-      <section class="section-header">
-        <h2>Projects</h2>
-      </section>
-
-      <section class="papers">
-
-      <article class="paper">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <img src="images/cellvit_after.jpg" alt="" width="160" height="160">
-            </div>
-            <img src="images/cellvit_before.jpg" alt="Nucleus embeddings from a frozen CellViT" width="160" height="160">
-          </div>
-        </div>
-        <div class="paper-info">
-          <a href="https://github.com/mpetro03/cellvit-nucleus-embeddings" class="papertitle">Nucleus Embeddings from a Frozen CellViT: Encoder Tokens vs. Decoder Features</a>
-          <div class="paper-authors"><strong>Mikhail Petrov</strong></div>
-          <div class="paper-venue"><em>Research project</em>, 2026</div>
-          <div class="paper-links"><a href="https://github.com/mpetro03/cellvit-nucleus-embeddings">code &amp; results</a></div>
-          <p class="paper-desc">Decoder features of a frozen CellViT beat the encoder tokens used by CellViT++ on cell types it was trained on (CoNSeP), but fall to zero-shot level on new immune subtypes (Lizard), where encoder tokens generalize far better. Area-weighted token pooling improves CellViT++ on both.</p>
-        </div>
-      </article>
-
-      </section>
-
       <footer class="site-footer">
         <p>
           Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
@@ -211,4 +211,3 @@
     </script>
   </body>
 </html>
-
