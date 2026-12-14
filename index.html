@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Mikhail Petrov</title>
+    <meta name="author" content="Mikhail Petrov">
+    <meta name="description" content="Mikhail Petrov — machine learning researcher working on Bayesian deep learning, transfer learning, and machine learning for biomedical imaging.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Mikhail Petrov">
+    <meta property="og:description" content="Machine learning researcher working on Bayesian deep learning, transfer learning, and machine learning for biomedical imaging.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/MikhailPetrov.jpg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Mikhail Petrov</h1>
+          <p>
+            I'm a machine learning researcher based in Medford, MA. I received my Ph.D. in Mechanical Engineering from <a href="https://www.tufts.edu/">Tufts University</a> in 2025, and my background is in computational physics and nanophysics.
+          </p>
+          <p>
+            My work centers on Bayesian deep learning, uncertainty-aware transfer learning, and machine learning for biomedical imaging, with applications to cancer-cell classification from atomic force microscopy. I have also worked on protein structure and binding prediction and on scalable GPU/HPC workflows.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:mikhail.petrov@tufts.edu">Email</a> &nbsp;/&nbsp;
+            <a href="data/MikhailPetrov-CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=nVHLFkoAAAAJ&amp;hl=en">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/CHILLQQ">GitHub</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/mikhail-petrov-5378a3262/">LinkedIn</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/MikhailPetrov.jpg"><img src="images/MikhailPetrov.jpg" alt="Mikhail Petrov" width="405" height="405"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in machine learning for health and biology, Bayesian deep learning and uncertainty quantification, representation learning and foundation models for biological data, atomic force microscopy and biomedical imaging, and first-principles simulation of materials (density functional theory). Some papers are <span class="highlight">highlighted</span>. <sup>*</sup> denotes equal contribution.
+        </p>
+      </section>
+
+      <section class="papers">
+
+      <article class="paper highlighted">
+        <div class="paper-media"><img src="images/de-elbo-aistats.jpg" alt="Learning Hyperparameters via a Data-Emphasized Variational Objective" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://openreview.net/forum?id=O2blXNfb0b" class="papertitle">Learning Hyperparameters via a Data-Emphasized Variational Objective</a>
+          <div class="paper-authors">Ethan Harvey, <strong>Mikhail Petrov</strong>, Michael C. Hughes</div>
+          <div class="paper-venue"><em>AISTATS</em>, 2026</div>
+          <div class="paper-links"><a href="https://openreview.net/forum?id=O2blXNfb0b">OpenReview</a> / <a href="https://arxiv.org/abs/2502.01861">arXiv</a> / <a href="https://github.com/tufts-ml/data-emphasized-ELBO">code</a> / <a href="https://openreview.net/forum?id=wzvP0CJ8h4">NeurIPS 2024 workshop version</a></div>
+          <p class="paper-desc">When models are heavily over-parameterized and the posterior is approximated as an isotropic Gaussian, the standard ELBO picks hyperparameters that underfit. Upweighting the likelihood by D/N fixes this and lets hyperparameters be learned by gradient ascent, cutting an 88+ hour grid search to under 3 hours with comparable accuracy.</p>
+        </div>
+      </article>
+
+      <article class="paper highlighted">
+        <div class="paper-media"><img src="images/tmlr.jpg" alt="Transfer Learning with Informative Priors" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://openreview.net/forum?id=BbvSU02jLg" class="papertitle">Transfer Learning with Informative Priors: Simple Baselines Better than Previously Reported</a>
+          <div class="paper-authors">Ethan Harvey<sup>*</sup>, <strong>Mikhail Petrov</strong><sup>*</sup>, Michael C. Hughes</div>
+          <div class="paper-venue"><em>Transactions on Machine Learning Research (TMLR)</em>, 2024</div>
+          <div class="paper-links"><a href="https://openreview.net/forum?id=BbvSU02jLg">OpenReview</a> / <a href="https://github.com/tufts-ml/bdl-transfer-learning">code</a></div>
+          <p class="paper-desc">A careful comparison across 5 datasets shows that standard initialization-only transfer learning is much stronger than earlier reports suggested, and that gains from source-informed priors vary widely by dataset.</p>
+        </div>
+      </article>
+
+
+      <article class="paper highlighted">
+        <div class="paper-media"><img src="images/afm_ms.jpg" alt="AFM-MS" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://www.sciencedirect.com/science/article/pii/S1369702124001871" class="papertitle">Mechanical Spectroscopy of Materials Using Atomic Force Microscopy (AFM-MS)</a>
+          <div class="paper-authors"><strong>Mikhail Petrov</strong>, D. Canena, N. Kulachenkov, N. Kumar, Pierre Nickmilder, Philippe Leclère, Igor Sokolov</div>
+          <div class="paper-venue"><em>Materials Today</em>, 2024</div>
+          <div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S1369702124001871">paper</a> / <a href="https://doi.org/10.1016/j.mattod.2024.08.021">DOI</a></div>
+          <p class="paper-desc">Combining multi-property AFM maps with machine-learning classification identifies the constituent material at every pixel, reaching 1.6 nm lateral spectroscopic resolution.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media"><img src="images/cells.jpg" alt="Distinguishing precancerous and cancerous cervical cells" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://www.mdpi.com/2073-4409/12/21/2536" class="papertitle">Machine Learning Allows for Distinguishing Precancerous and Cancerous Human Epithelial Cervical Cells Using High-Resolution AFM Imaging of Adhesion Maps</a>
+          <div class="paper-authors"><strong>Mikhail Petrov</strong>, Igor Sokolov</div>
+          <div class="paper-venue"><em>Cells</em>, 2023</div>
+          <div class="paper-links"><a href="https://www.mdpi.com/2073-4409/12/21/2536">paper</a></div>
+          <p class="paper-desc">Random forests on AFM adhesion maps separate precancerous from cancerous cervical cells far better than a fractal-dimension baseline (AUC 0.93 vs. 0.79).</p>
+        </div>
+      </article>
+
+      <article class="paper highlighted">
+        <div class="paper-media"><img src="images/biomed.jpg" alt="Geometrical features of cell surface and cancer aggressiveness" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://www.mdpi.com/2227-9059/11/1/191" class="papertitle">Identification of Geometrical Features of Cell Surface Responsible for Cancer Aggressiveness: Machine Learning Analysis of Atomic Force Microscopy Images of Human Colorectal Epithelial Cells</a>
+          <div class="paper-authors"><strong>Mikhail Petrov</strong>, Igor Sokolov</div>
+          <div class="paper-venue"><em>Biomedicines</em>, 2023</div>
+          <div class="paper-links"><a href="https://www.mdpi.com/2227-9059/11/1/191">paper</a></div>
+          <p class="paper-desc">A machine-learning approach that pinpoints which regions of the cell surface drive the classification of colorectal cells as more or less aggressive.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media"><img src="images/mbenes.jpg" alt="Superconductivity in 2D metal borides" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://link.aps.org/doi/10.1103/PhysRevMaterials.6.024803" class="papertitle">High-Temperature Multigap Superconductivity in Two-Dimensional Metal Borides</a>
+          <div class="paper-authors">Cem Sevik, Jonas Bekaert, <strong>Mikhail Petrov</strong>, Milorad V. Milošević</div>
+          <div class="paper-venue"><em>Physical Review Materials</em>, 2022</div>
+          <div class="paper-links"><a href="https://link.aps.org/doi/10.1103/PhysRevMaterials.6.024803">paper</a> / <a href="https://arxiv.org/abs/2112.04317">arXiv</a></div>
+          <p class="paper-desc">First-principles Eliashberg calculations across many 2D metal borides (MBenes) find multigap superconductivity with critical temperatures up to 72 K.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media"><img src="images/ga.jpg" alt="Superconductivity in gallenene" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://dx.doi.org/10.1088/2053-1583/ac0713" class="papertitle">Superconductivity in Gallenene</a>
+          <div class="paper-authors"><strong>Mikhail Petrov</strong>, Jonas Bekaert, Milorad V. Milošević</div>
+          <div class="paper-venue"><em>2D Materials</em>, 2021</div>
+          <div class="paper-links"><a href="https://dx.doi.org/10.1088/2053-1583/ac0713">paper</a> / <a href="https://arxiv.org/abs/2104.01031">arXiv</a></div>
+          <p class="paper-desc">Gallium monolayers turn out to be intrinsic electron–phonon superconductors with T<sub>c</sub> of 7–10 K, above that of bulk gallium; hydrogenation boosts it further.</p>
+        </div>
+      </article>
+
+      <article class="paper highlighted">
+        <div class="paper-media"><img src="images/mgb2.jpg" alt="Hydrogenated monolayer MgB2" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://link.aps.org/doi/10.1103/PhysRevLett.123.077001" class="papertitle">Hydrogen-Induced High-Temperature Superconductivity in Two-Dimensional Materials: The Example of Hydrogenated Monolayer MgB<sub>2</sub></a>
+          <div class="paper-authors">Jonas Bekaert<sup>*</sup>, <strong>Mikhail Petrov</strong><sup>*</sup>, Alex Aperis, Peter M. Oppeneer, Milorad V. Milošević</div>
+          <div class="paper-venue"><em>Physical Review Letters</em>, 2019</div>
+          <div class="paper-links"><a href="https://link.aps.org/doi/10.1103/PhysRevLett.123.077001">paper</a> / <a href="https://arxiv.org/abs/1902.03818">arXiv</a></div>
+          <p class="paper-desc">Hydrogen adatoms raise the critical temperature of monolayer MgB<sub>2</sub> to 67 K, and above 100 K under biaxial tensile strain.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media"><img src="images/radachlorin.jpg" alt="Luminescence spectrum of Radachlorin" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://www.sciencedirect.com/science/article/pii/S0009261416308314" class="papertitle">Visible to Near IR Luminescence Spectrum of Radachlorin under Excitation at 405 nm</a>
+          <div class="paper-authors">V. P. Belik, I. M. Gadzhiev, M. V. Petrenko, <strong>Mikhail Petrov</strong>, I. V. Semenova, O. S. Vasyutinskii</div>
+          <div class="paper-venue"><em>Chemical Physics Letters</em>, 2016</div>
+          <div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0009261416308314">paper</a></div>
+          <p class="paper-desc">The first recorded 600–1350 nm luminescence spectrum of Radachlorin in water, with the singlet-oxygen signal isolated by time-resolved photon counting.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media"><img src="images/crystsilica.jpg" alt="Crystallization of a-Si:H films" width="160" height="160"></div>
+        <div class="paper-info">
+          <a href="https://link.springer.com/article/10.1134/S1063785016080058" class="papertitle">Crystallization of Amorphous Hydrogenated Silicon (a-Si:H) Films under Irradiation with Femtosecond Laser Pulses</a>
+          <div class="paper-authors">V. P. Belik, O. S. Vasyutinskii, A. V. Kukin, <strong>Mikhail Petrov</strong>, R. S. Popov, E. I. Terukov</div>
+          <div class="paper-venue"><em>Technical Physics Letters</em>, 2016</div>
+          <div class="paper-links"><a href="https://link.springer.com/article/10.1134/S1063785016080058">paper</a></div>
+          <p class="paper-desc">Femtosecond-laser crystallization of a-Si:H films has a sharp threshold and works best at 740–760 nm.</p>
+        </div>
+      </article>
+
+      </section>
+
+      <section class="section-header">
+        <h2>Projects</h2>
+      </section>
+
+      <section class="papers">
+
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/cellvit_after.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/cellvit_before.jpg" alt="Nucleus embeddings from a frozen CellViT" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/mpetro03/cellvit-nucleus-embeddings" class="papertitle">Nucleus Embeddings from a Frozen CellViT: Encoder Tokens vs. Decoder Features</a>
+          <div class="paper-authors"><strong>Mikhail Petrov</strong></div>
+          <div class="paper-venue"><em>Research project</em>, 2026</div>
+          <div class="paper-links"><a href="https://github.com/mpetro03/cellvit-nucleus-embeddings">code &amp; results</a></div>
+          <p class="paper-desc">Decoder features of a frozen CellViT beat the encoder tokens used by CellViT++ on cell types it was trained on (CoNSeP), but fall to zero-shot level on new immune subtypes (Lizard), where encoder tokens generalize far better. Area-weighted token pooling improves CellViT++ on both.</p>
+        </div>
+      </article>
+
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(o) { o.classList.remove('hover-active'); });
+          if (active) card.classList.add('hover-active');
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>
